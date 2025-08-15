@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michael Efe</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- <link rel="stylesheet" href="bootstrap-5.0.2-dist/css/bootstrap.min.css"> -->
+    <!-- <link rel="stylesheet" href="fontawesome-free-6.7.2-web/css/all.min.css"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <style>
+        body{
+            background-color: #121212;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            padding: auto;
+            margin: 0;
+            font-size: inherit;
+            font-weight: inherit;
+            color: #E6E6E6;
+            size: 100%;
+            height: 100%;
+            width: 100%;
+            cursor: default;
+        }
+        .navbar{
+            position: fixed;
+            display: flex;
+            padding: 1%;
+             }
+        
+        a{
+            color: #E6E6E6;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        img{
+            cursor: pointer;
+        }
+        .container{
+            background-image: linear-gradient(45deg, #8A2BE2, #00FFFF);
+            width: 85%;
+            height: 50%;
+            margin-top: 3%;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            padding: 5%;
+            border-radius: 1rem;
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.3); 
+            transition: transform 0.6s ease;
+        }
+        .job{
+            background-image: linear-gradient(45deg, #8A2BE2, #00FFFF);
+            width: 100%;
+        }
+
+        .services{
+            grid-template-columns: repeat(3);
+
+        }
+        
+        .progress-bar{
+            background-color: #8A2BE2;
+            transition: width 1.5s ease-in-out;
+        }
+        #typewriter {
+            font-family: monospace;
+            font-size: 24px;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+        .logos{
+            margin-left: 30%; 
+            margin-top: -5%; 
+            padding: 1%;
+            font-size: 150%;
+            color: #121212;
+        }
+        .front:hover {
+            transform: scale(1.03);
+            transition: transform 0.3s ease-in-out;
+        } 
+        .back:hover {
+            transform: scale(1.03);
+            transition: transform 0.3s ease-in-out;
+        } 
+
+        .fade-in{
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.8s ease-in-out;
+        }
+        .fade-in.visible{
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+            @keyframes typing {
+                from { width: 0; }
+                to { width: 100%; }
+            }
+
+            @keyframes blink {
+                50% { border-color: transparent; }
+            }
+
+            .bd-placeholder-img {
+                font-size: 1.125rem;
+                text-anchor: middle;
+                -webkit-user-select: none;
+                -moz-user-select: none;
+                user-select: none;
+            }
+
+                @media (min-width: 768px) {
+                    .bd-placeholder-img-lg {
+                    font-size: 3.5rem;
+                    }
+                    
+                }
+    </style>
+</head>
+<body>
+
+        <nav class="navbar navbar-expand-md navbar-dark fixed-top" style="background-color: #121212;">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#Home">Home</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                    <div class="collapse navbar-collapse" id="navbarCollapse">
+                        <ul class="navbar-nav me-auto mb-2 mb-md-0">
+                            <li class="nav-item">
+                                <a class="nav-link" href="#Expertise">Expertise</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#Services">Services</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#Contact">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            
+        <br id="Home">
+
+            <div class="container border-border" style="padding: 5%; margin-top: 10%; margin-bottom: 3%;">
+                <img src="mike.png" alt="My Pic" style="width: 25%; border-radius: 50%;" class="me" data-bs-toggle="modal" data-bs-target="#modalId">
+                <div class="text" style="display: grid; font-size: 100%;">
+                    <h4 class="name" style="margin-left: 30%; margin-top: -17%; font-family: cursive;"><b>&lt;Michael Efe/&gt;</b></h4>
+                    <h4 id="typewriter" style="margin-left: 30%; margin-top: -11%; padding: 1%;"></h4>
+
+                    <h5 class="logos">
+                        <i class="fab fa-html5"></i>
+                        <i class="fab fa-css"></i>
+                        <i class="fab fa-js"></i>
+                        <i class="fab fa-php"></i>
+                        <!-- <i class="fab fa-figma"></i> -->
+                    </h5>
+
+                </div>
+            </div>
+
+            <div class="modal fade" id="modalId" tabindex="-1" data-bs-backdrop="static" data-bs-keyboard="false" role="dialog" aria-labelledby="modalTitleId" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-md" role="document">
+    <div class="modal-content" style="background-color: #121212;">
+      <div class="modal-header" style="background-color: #121212;">
+        <h5 class="modal-title" id="modalTitleId" style="color: #E6E6E6;">Full Image</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body"><img src="mike.png" alt="My Pic" style="width: 100%; height: 100%;"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+        <br>
+
+        <div class="about" style="padding: 5%;">
+            <center><h5><b>About Me</b></h5>
+                <p>Hi I'm Michael Efe, An aspiring Entrepreneur. I craft seamless digital experiences with expertise in <b>both frontend and backend technologies, I specialize in PHP development.</b>
+                   I am also a Football Enthusatist and I love Gaming.</p></center>
+        </div>
+
+        <center><a href="under.html"><button class="btn btn-light">View my Projects</button></a></center>
+
+        <br><br>
+
+        <div id="Expertise" class="job" style="padding: 5%; margin-top: 10%; margin-bottom: 10%;">
+        <center><h3><b>My Expertise</b></h3>
+            <p> My expertise includes modern PHP frameworks, procedual programming, and best practices for clean and maintainable code.</p></center>
+            <div class="work d-flex flex-column flex-md-row gap-3" style="width: 100%; padding: 3%;">
+                
+                <div class="front border-border" style="background-color: #121212; width: 100%; margin: 1.4%; padding: 2.1%; border-radius: 1rem;  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3); transition: transform 0.3s ease;" >
+                    <h6><i class="fa fa-desktop"></i><b>&nbsp;Frontend Development</b></h6>
+                    <p class="text-muted">I can create responsive user interfaces with modern technologies</p>
+                    <div style="display: flex;">
+                        <p><i>HTML</i>&nbsp;&nbsp;<div class="progress w-100">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%;" id="htmlBar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"> 95% </div>
+                        </div> </p>
+                    </div>
+                    
+                    <div style="display: flex;">
+                        <p><i>CSS</i>&nbsp;&nbsp;<div class="progress w-100">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%;" id="cssBar" aria-valuenow="0"  aria-valuemin="0"  aria-valuemax="100"> 87% </div>
+                        </div> </p>
+                    </div>
+                    
+                    <div style="display: flex;">
+                        <p><i>Javascript</i>&nbsp;&nbsp;<div class="progress w-100">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%;" id="jsBar" aria-valuenow="0"  aria-valuemin="0"  aria-valuemax="100"> 77% </div>
+                        </div> </p>
+                    </div>
+                    
+                    <div style="display: flex;">
+                        <p><i>Jquery</i>&nbsp;&nbsp;<div class="progress w-100">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%;" id="jqBar" aria-valuenow=""  aria-valuemin="0"  aria-valuemax="100"> 74% </div>
+                        </div> </p>
+                    </div>
+                    
+                </div>
+                <br>
+                
+                <div class="back border-border" style="background-color: #121212; width: 100%; margin: 1.4%; padding: 2.1%; border-radius: 1rem;  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3); transition: transform 0.3s ease;">
+                    <h6><i class="fa fa-database"></i><b>&nbsp;Backend Development</b></h6>
+                    <p class="text-muted">I also build robust server-side applications</p>
+                    <div style="display: flex;">
+                        <p><i>PHP</i>&nbsp;&nbsp;<div class="progress w-100">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%;" id="phpBar" aria-valuenow="0"  aria-valuemin="0"  aria-valuemax="100"> 85% </div>
+                        </div> </p>
+                    </div>
+                    
+                    <div style="display: flex;">
+                        <p><i>MySQL</i>&nbsp;&nbsp;<div class="progress w-100">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%;" id="myBar" aria-valuenow="0"  aria-valuemin="0"  aria-valuemax="100"> 79% </div>
+                        </div> </p>
+                    </div>
+                    
+                    <div style="display: flex;">
+                        <p><i>Ajax</i>&nbsp;&nbsp;<div class="progress w-100">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%;" id="ajBar" aria-valuenow="0"  aria-valuemin="0"  aria-valuemax="100"> 73% </div>
+                        </div> </p>
+                    </div>
+                    
+                </div>
+            </div>
+
+            <center>My expertise lay in the above fields and the progress bar indicates although not accurately my skill level in each of them.</center>
+
+        </div>
+
+            <br id="Services">
+            
+        <center class="fade-in" style="padding: 1%;"><h5><b>My Services</b></h5>
+            <p>I offer a wide a range of services but they can all be categorized under the following</p>
+
+        <div id="carouselId" class="carousel slide w-75" data-bs-ride="carousel" style="padding: 2.5%; margin-bottom: 5%;">
+            <ol class="carousel-indicators">
+                <li data-bs-target="#carouselId" data-bs-slide-to="0" class="active" aria-current="true" aria-label="First slide"></li>
+                <li data-bs-target="#carouselId" data-bs-slide-to="1" aria-label="Second slide"></li>
+                <li data-bs-target="#carouselId" data-bs-slide-to="2" aria-label="Third slide"></li>
+            </ol>
+            <div class="carousel-inner" role="listbox">
+                <div class="carousel-item active">
+                <img src="webdev.png" class="w-100 d-block" alt="Website Development"/>
+                <div class="carousel-caption d-none d-md-block">
+                    <h3><b>Website Development</b></h3>
+                    <p>I can build websites and webapps like an E-commerce website, an Inventory Management System and others.</p>
+                </div>
+                </div>
+                <div class="carousel-item">
+                <img src="Web-Design.png" class="w-100 d-block" alt="Website Design" />
+                <div class="carousel-caption d-none d-md-block">
+                    <h3><b>Website Design</b></h3>
+                    <p>I can also build responsive websites or webapps like a Portofolio website, a Weather webapp and many more.</p>
+                </div>
+                </div>
+                <div class="carousel-item">
+                <img src="Database-Management-System.png" class="w-100 d-block" alt="Database Management System"
+                />
+                <div class="carousel-caption d-none d-md-block">
+                    <h3><b>Database Management System</b></h3>
+                    <p>I also manage databases with my expertise in MySQL.</p>
+                </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselId" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselId" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        </center>
+        <div id="Contact" class="contact" style="padding: 5%;">
+            <center><h5><b>Ready to Work Together?</b></h5>
+            <p><b>I'm available for freelance projects and full-time opportunities.</b> Let's create something amazing together! <br>
+               Feel free to contact me on all my social media handles</p>
+            <a href="mailto:efemichael712@gmail.com"><button class="btn btn-light btn-outline-warning"><i class="fas fa-envelope"></i></button></a>
+            <a href="https://wa.me/2348152640998" target="_blank"><button class="btn btn-light btn-outline-success"><i class="fab fa-whatsapp"></i></button></a>
+            <a href="https://www.facebook.com/efe.michael.829768" target="_blank"><button class="btn btn-light btn-outline-primary"><i class="fab fa-facebook"></i></button></a>
+            <a href="https://www.linkedin.com/in/michael-efe-06393537a" target="_blank"><button class="btn btn-light btn-outline-primary"><i class="fab fa-linkedin"></i></button></a>
+            <a href="tel:+2348152640998"><button class="btn btn-light btn-outline-secondary"><i class="fas fa-mobile-screen"></i></button></a>
+            <a href="https://www.github.com/efe.michael" target="_blank"><button class="btn btn-light btn-outline-dark"><i class="fab fa-github"></i></button></a>
+            </center><br>
+            <center><a href="under.html"><button class="btn btn-light">View my Projects</button></a></center>
+        </div>
+        <br>
+
+        <footer style="text-align: center; padding: 5%;"> By Michael Efe © 2025 </footer>
+
+   <script>
+    // The display text that is typed in the container
+    const texts = [
+      "I'm a Freelancer!",
+      "I'm a Web Developer!",
+      "I'm a Techie!",
+    ];
+
+    // Where the text should display
+    const typewriter = document.getElementById("typewriter");
+    let i = 0;
+
+    // Writing the function for the typing animation
+    function typeText(text, callback) {
+      let index = 0;
+      typewriter.textContent = '';
+      const typingInterval = setInterval(() => {
+        if (index < text.length) {
+          typewriter.textContent += text.charAt(index);
+          index++;
+        } else {
+          clearInterval(typingInterval);
+          setTimeout(callback, 1500); // Pause before clearing
+        }
+      }, 80);
+    }
+
+    // Looping the function
+    function startLoop() {
+      typeText(texts[i], () => {
+        setTimeout(() => {
+          i = (i + 1) % texts.length;
+          startLoop();
+        }, 500); // Pause before next type
+      });
+    }
+
+    // Start the typing effect
+    startLoop();
+  </script>
+
+  <script>
+
+    // Target progressbar IDs 
+    const barConfigs = [
+    { id: 'htmlBar', value: 95 },
+    { id: 'cssBar', value: 87 },
+    { id: 'jsBar', value: 77 },
+    { id: 'jqBar', value: 74 },
+    { id: 'phpBar', value: 85 },
+    { id: 'myBar', value: 79 },
+    { id: 'ajBar', value: 73 }
+    ];
+
+    const animatedBars = new Set(); // to keep track of already animated bars
+
+    const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        const bar = entry.target;
+        const id = bar.id;
+
+        if (entry.isIntersecting && !animatedBars.has(id)) {
+        const config = barConfigs.find(b => b.id === id);
+        if (config) {
+            bar.style.width = config.value + '%';
+            bar.setAttribute('aria-valuenow', config.value);
+            animatedBars.add(id);
+        }
+        }
+    });
+    }, {
+    threshold: 0.5
+    });
+
+    // Observe each bar
+    barConfigs.forEach(config => {
+    const bar = document.getElementById(config.id);
+    if (bar) {
+        observer.observe(bar);
+    }
+    });
+
+    </script>
+
+        <script>
+             window.addEventListener('scroll',() => {
+             document.querySelectorAll('.fade-in').forEach(el => {
+             const rect = el.getBoundingClientRect();
+             if(rect.top < window.innerHeight - 50) {
+                  el.classList.add('visible');
+                  }
+                 })
+                })
+        </script>
+
+<script>
+  const myModal = new bootstrap.Modal(
+    document.getElementById("modalId"),
+    options,
+  );
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+    <!-- <script src="bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script> -->
+</body>
+</html>
